@@ -1,5 +1,8 @@
-## Hi there 👋
+## 小小的自介
 
+一個大學生的github，紀錄做過的專案
+
+目前正在做道路損壞辨識相關的機器學習
 <!--
 **ryan216chen/ryan216chen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
